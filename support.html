@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Support – FreezeFlow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #fdf8f2;
+      --soft-blue: #dceef7;
+      --accent: #5ba4cf;
+      --dark: #1e2d3d;
+      --muted: #6b7f91;
+      --border: #d5e8f3;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 400;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #dceef7 0%, #eaf4fb 60%, #fdf8f2 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '❄️';
+      font-size: 80px;
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      opacity: 0.12;
+      transform: rotate(-15deg);
+    }
+
+    header::after {
+      content: '🍼';
+      font-size: 70px;
+      position: absolute;
+      bottom: -10px;
+      right: 10px;
+      opacity: 0.12;
+      transform: rotate(10deg);
+    }
+
+    .app-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 24px 64px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      padding: 36px 40px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(91,164,207,0.07);
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+
+    p, li {
+      color: #3d5166;
+      font-size: 0.97rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    ul li { margin-bottom: 8px; }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 16px;
+      background: var(--accent);
+      color: white;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      letter-spacing: 0.03em;
+      transition: background 0.2s;
+    }
+
+    .contact-btn:hover {
+      background: #4a8fb8;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .faq-q {
+      font-weight: 700;
+      color: var(--dark);
+      margin-top: 18px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-name">FreezeFlow</div>
+  <p>Support</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>We're Here to Help 💙</h2>
+    <p>Having trouble with FreezeFlow or have a question? We'd love to hear from you. Send us an email and we'll get back to you as soon as possible.</p>
+    <a class="contact-btn" href="mailto:support@freezeflow.app">Email Support</a>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+
+    <p class="faq-q">Is my data backed up?</p>
+    <p>All your data is stored locally on your device. We recommend using iCloud backup to keep your data safe. FreezeFlow itself does not back up your data to external servers.</p>
+
+    <p class="faq-q">What happens if I delete the app?</p>
+    <p>Deleting the app will remove all locally stored data. Make sure to export or note down important information before uninstalling.</p>
+
+    <p class="faq-q">Does FreezeFlow work offline?</p>
+    <p>Yes! FreezeFlow works fully offline. No internet connection is needed to track your stash.</p>
+
+    <p class="faq-q">How do I report a bug?</p>
+    <p>Please email us with a description of the issue and your iOS version. Screenshots are always helpful!</p>
+  </div>
+
+  <div class="card">
+    <h2>Privacy</h2>
+    <p>We take your privacy seriously. FreezeFlow collects no personal data. Read our full <a href="privacy.html">Privacy Policy</a> for details.</p>
+  </div>
+
+</main>
+</body>
+</html>
